@@ -1,0 +1,37 @@
+{
+  "name": "hasem-middleware",
+  "version": "0.1.3",
+  "description": "ExpressJS Middleware for secure your apis",
+  "keywords": [
+    "hasem",
+    "security",
+    "middleware",
+    "express",
+    "hasemsecurity"
+  ],
+  "homepage": "https://github.com/hnalbantoglu/hasem-node-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/hnalbantoglu/hasem-node-sdk/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hnalbantoglu/hasem-node-sdk.git"
+  },
+  "license": "MIT",
+  "author": "Efe",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+    "dependencies": {
+    "axios": "^1.13.2",
+    "express": "^5.2.1",
+    "fs": "^0.0.1-security",
+    "util": "^0.12.5"
+  },
+  "devDependencies": {}
+}
